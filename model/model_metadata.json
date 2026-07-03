@@ -1,0 +1,42 @@
+{
+  "model_name": "LightGBM",
+  "trained_at": "2026-06-15T22:33:19.112525",
+  "features": [
+    "baseScore",
+    "baseSeverity",
+    "attackVector",
+    "attackComplexity",
+    "privilegesRequired",
+    "userInteraction",
+    "scope",
+    "confidentialityImpact",
+    "integrityImpact",
+    "availabilityImpact"
+  ],
+  "test_metrics": {
+    "Accuracy": 0.683721,
+    "Precision": 0.619565,
+    "Sensitivity": 0.746073,
+    "Specificity": 0.633891,
+    "BA": 0.689982,
+    "F1": 0.67696,
+    "ROC-AUC": 0.74773
+  },
+  "cv_metrics": {
+    "Accuracy_mean": 0.705039,
+    "Accuracy_std": 0.016187,
+    "Precision_mean": 0.641954,
+    "Precision_std": 0.018029,
+    "Sensitivity_mean": 0.762871,
+    "Sensitivity_std": 0.031299,
+    "F1_mean": 0.696798,
+    "F1_std": 0.017354,
+    "ROC-AUC_mean": 0.764258,
+    "ROC-AUC_std": 0.015435,
+    "BA_mean": 0.710832,
+    "BA_std": 0.016022,
+    "Specificity_mean": 0.658792,
+    "Specificity_std": 0.029799
+  },
+  "hyperparams": "{'boosting_type': 'gbdt', 'class_weight': None, 'colsample_bytree': 1.0, 'importance_type': 'split', 'learning_rate': 0.05, 'max_depth': -1, 'min_child_samples': 20, 'min_child_weight': 0.001, 'min_split_gain': 0.0, 'n_estimators': 200, 'n_jobs': None, 'num_leaves': 31, 'objective': None, 'random_state': 42, 'reg_alpha': 0.005, 'reg_lambda': 0.001, 'subsample': 1.0, 'subsample_for_bin': 200000, 'subsample_freq': 0, 'verbose': -1}"
+}
